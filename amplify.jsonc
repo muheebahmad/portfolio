@@ -2,7 +2,7 @@
   "name": "muheeb-ahmad",
   "deploy": {
     "install": "true",
-    "build": "mkdir -p dist && cp index.html dist/",
+    "build": "mkdir -p dist && cp -r index.html favicon.ico apple-touch-icon.png robots.txt assets dist/",
     "output_directory": "dist"
   },
   "env": {
